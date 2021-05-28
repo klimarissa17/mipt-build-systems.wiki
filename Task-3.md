@@ -29,6 +29,20 @@
 
 ### How to build: 
 
+**REQUIREMENTS: **
+The following build script assumes you have sysroot and toolchain from the links above stored in directories named 'sysroot' and 'toolchain' accordingly in the same directory with the TechProgSimpleLibrary repo (as on the scheme below):
+```
+--> big_dir 
+----> big_dir/sysroot
+----> big_dir/toolchain
+----> big_dir/TechProgSimpleLibrary
+-------> big_dir/TechProgSimpleLibrary/CMakeLists.txt
+-------> big_dir/TechProgSimpleLibrary/Toolchain.cmake
+-------> big_dir/TechProgSimpleLibrary/sources_and_some_other_stuff
+```
+
+Then, your build script will hopefully look like that: 
+
 ```
 mkdir bld && cd bld
 cmake .. -DCMAKE_TOOLCHAIN_FILE=../Toolchain.cmake
