@@ -14,6 +14,14 @@
 * Файлы переносятся на плату (делается проверяющей системой автоматически)
 * На плате собирается еще один проект, который подключает хедеры/библиотеки из предыдущего пункта
 
+### How to build: 
+
+```
+mkdir bld && cd bld
+cmake .. -DCMAKE_TOOLCHAIN_FILE=../Toolchain.cmake
+make 
+make install
+```
 
 Алгоритм действия
 1. Клонируйте репозиторий: https://github.com/akhtyamovpavel/TechProgSimpleLibrary (он собирается под Linux и Mac спокойно)
