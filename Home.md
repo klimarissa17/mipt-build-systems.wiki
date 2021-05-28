@@ -1,1 +1,1 @@
-blah 
+Welcome to mipt-build-systems! 
