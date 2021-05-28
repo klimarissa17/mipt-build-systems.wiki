@@ -3,7 +3,7 @@
 
 ## Task 4
 
-**Task description:**
+### Task description:
 
 https://github.com/magdasta/instagram-7.7.-decompiled-/blob/master/assets/filters/lo_fi/map.png
 
@@ -16,11 +16,11 @@ https://github.com/magdasta/instagram-7.7.-decompiled-/blob/master/assets/filter
 
 Кодогенерация должна быть сделана через CMake.
 
-**Notes:**
+### Notes:
 There is a cat image included in this repository as an example of this stuff actually working. Here is the [source image](https://github.com/klimarissa17/mipt-build-systems/blob/main/task4/cat.jpg) and [here](https://github.com/klimarissa17/mipt-build-systems/tree/main/task4/res) you can find its transformed versions.
 
 
-**How to build:**
+### How to build:
 
 You'll need to specify path to the image you want to be transformed. 
 
