@@ -7,6 +7,8 @@
 
 Необходимо написать необходимые действия для работоспособности всех бинарных файлов.
 
+**Notes:**
+Everything can be found in the Dockerfile.
 
 ### How to build: 
 
