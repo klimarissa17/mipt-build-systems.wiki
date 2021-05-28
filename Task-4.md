@@ -51,5 +51,7 @@ cmake ..
 make
 ./with_codegen path/to/img [path/to/res]
 ./no_codegen path/to/img path/to/matrix [path/to/res]
+```
+
 
 That's it. Enjoy your lo-fi pictures.
