@@ -18,7 +18,7 @@
 * Должна быть создана папка lib, в которой должны лежать собранные динамические библиотеки.
 
 
-###Notes:
+### Notes:
 
 This task also contained a more complex subtask, but I guess it was optional, so... not today.
 
