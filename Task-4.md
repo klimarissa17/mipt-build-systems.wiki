@@ -24,7 +24,7 @@ There is a cat image included in this repository as an example of this stuff act
 
 You'll need to specify path to the image you want to be transformed. 
 
-**IMPORTANT!!!!**
+**IMPORTANT!**
 The codegen way requires your transformation matrix to be located in the source directory and be named 'map.png' (as it does in this repository). If you want to relocate or rename it, you have to edit the following part in the CMakeLists.txt: 
 
 ```
