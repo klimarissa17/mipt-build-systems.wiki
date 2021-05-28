@@ -1,1 +1,1 @@
-Welcome to mipt-build-systems! 
+Welcome to mipt-build-systems! You can read detailed descriptions on different tasks using the sidebar on the right.
