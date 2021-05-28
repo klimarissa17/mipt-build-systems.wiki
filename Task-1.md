@@ -31,4 +31,4 @@ cmake ..
 make
 ./main
 ```
-If everything is right, the main.cpp and both lib.h and index.h should say hello.
+If everything is right, main.cpp and both lib.h and index.h should say hello.
