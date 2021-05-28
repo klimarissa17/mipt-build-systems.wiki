@@ -29,7 +29,8 @@
 
 ### How to build: 
 
-**REQUIREMENTS: **
+**REQUIREMENTS:**
+
 The following build script assumes you have sysroot and toolchain from the links above stored in directories named 'sysroot' and 'toolchain' accordingly in the same directory with the TechProgSimpleLibrary repo (as on the scheme below):
 ```
 --> big_dir 
